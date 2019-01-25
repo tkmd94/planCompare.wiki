@@ -1,8 +1,8 @@
 * 使用方法について
 
 1. 「planCompare.cs」を「%%ARIASERVER%%\va_data$\ProgramData\Vision\PublishedScripts」にコピーする。
-　　
-　　%%ARIASERVER%%の部分は施設のサーバー名に置き換えてください。
+
+　　　注）%%ARIASERVER%%の部分は施設のサーバー名に置き換えてください。
 
 2. Clinical protocolにアタッチされているプランをロードします。
 
